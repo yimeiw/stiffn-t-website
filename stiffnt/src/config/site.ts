@@ -6,6 +6,8 @@
 export const site = {
   name: "Stiffn't",
   studio: "Silencio Studio",
+  /** Shown on the Privacy Policy page. */
+  contactEmail: "stretchypetlah@gmail.com",
   downloadUrl: "https://testflight.apple.com/join/EPH1D269",
   photobooth: {
     /** How long a "Get it on my phone" photo lives before it's deleted. */

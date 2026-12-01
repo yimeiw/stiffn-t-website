@@ -28,6 +28,7 @@ const LINKS = [
   { title: "Home", href: "/" },
   { title: "Features", href: "/#features" },
   { title: "Photobooth", href: "/photobooth" },
+  { title: "Privacy Policy", href: "/privacy" },
 ];
 
 /**
